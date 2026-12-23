@@ -1,0 +1,13 @@
+{
+  "name": "notes-check-7",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "pretest": "node scripts/env-snapshot.mjs --label=pretest",
+    "test": "node --test test/*.test.mjs",
+    "snapshot": "node scripts/env-snapshot.mjs"
+  }
+}
